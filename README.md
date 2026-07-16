@@ -70,7 +70,6 @@ Ao concluir a segunda fase, o jogador retorna ao menu principal.
 
 ## Estrutura principal do projeto
 
-```text
 Assets/
 ├── Animations/
 ├── Art/
